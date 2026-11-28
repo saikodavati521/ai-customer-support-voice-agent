@@ -82,8 +82,15 @@ The knowledge base is prepared separately from live calls. `docs ingest.py` scan
 
 Re-running ingestion recreates the configured collection and replaces its contents. Stop the LiveKit worker before ingesting because the worker holds the local ChromaDB database open.
 
+<img width="1300" height="649" alt="Screenshot 2026-11-24 223614" src="https://github.com/user-attachments/assets/48cfdd57-e687-470f-b096-bf08e8874ad9" />
 
 
-## Scope
+
+## Project Demo
+
+[▶️ Watch AI Customer Support Voice Agent Demo]([Screen Recording 2026-11-24 222909.mp4](https://github.com/saikodavati521/ai-customer-support-voice-agent/blob/3ec12f9a5893c554baa54626d28a6c723e11ce09/Screen%20Recording%202026-11-24%20222909.mp4))
+
+
+Scope ::
 
 The architecture can be extended to support real phone numbers, SIP trunking, inbound and outbound call routing, cloud deployment, and production-level security. With additional telephony integration, infrastructure, and security configurations, the prototype can evolve into a scalable AI-powered customer support system for real-world business applications.
