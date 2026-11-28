@@ -5,11 +5,19 @@ AI Customer Support Voice Agent is a real-time conversational AI application des
 
 The project demonstrates how Voice Activity Detection (VAD), Speech-to-Text (STT), Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Text-to-Speech (TTS) can be integrated to build intelligent voice agents capable of listening, understanding, processing information, and responding through natural speech.
 
+
+<img width="1672" height="941" alt="AI Customer Support Voice Agent Architecture" src="https://github.com/user-attachments/assets/ffe3d6ef-d5ca-48c7-88d8-86555c188e2a" />
+
+
 The application uses LiveKit for real-time voice communication, Google Gemini API for AI response generation, Deepgram Nova 3 for speech recognition, Inworld for speech synthesis, LangChain and LangGraph for AI workflow orchestration, Sentence Transformers for embedding generation, and ChromaDB for storing and retrieving document embeddings.
 
 The current implementation uses Synthetic Company data  as its knowledge source. PDF documents are processed, converted into embeddings, and stored in ChromaDB, allowing the AI agent to retrieve relevant information and generate context-aware responses to customer questions.
 
 The architecture is designed to be adaptable across different companies and domains by changing the knowledge sources, AI configuration, business logic, and integrations. The long-term vision is to develop a reusable real-time voice AI framework that can support customer service, technical support, product enquiries, and business automation across multiple industries
+
+
+<img width="1536" height="1024" alt="AI_Voice_Agent_Architecture_Fixed" src="https://github.com/user-attachments/assets/291af9ed-916a-4e42-a023-0c24aca20a01" />
+
 
 
 Requirements::
