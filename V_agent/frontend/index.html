@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <title>KSN INDUSTRIES</title>
+  <style>
+    :root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#090a0d;color:#f4f6fb;font-synthesis:none}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 42%,#171a25 0,#0b0c10 48%,#08090b 100%);display:flex;flex-direction:column}
+    .topbar{height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,56px);border-bottom:1px solid #ffffff10}
+    .brand{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:650;letter-spacing:.01em}.brand-mark{width:28px;height:28px;border-radius:9px;background:linear-gradient(140deg,#21e5ed,#4387ff 55%,#8565ff);display:grid;place-items:center;box-shadow:0 0 25px #548cff55}.brand-mark svg{width:17px;height:17px}
+    .secure{font-size:12px;color:#8d95a7;display:flex;align-items:center;gap:8px}.secure i{width:7px;height:7px;border-radius:50%;background:#596170}
+    main{flex:1;display:flex;align-items:center;justify-content:center;padding:42px 20px}.call-card{width:min(100%,1050px);min-height:min(750px,calc(100vh - 110px));border:1px solid #ffffff12;border-radius:28px;background:linear-gradient(145deg,#17191fef,#111318f5);box-shadow:0 30px 100px #0008,inset 0 1px #ffffff08;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden;padding:clamp(30px,6vh,62px) 24px 36px}
+    .call-card:before{content:"";position:absolute;width:560px;height:400px;top:10%;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,#3149a31b,transparent 68%);pointer-events:none}
+    .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:#8992a7;font-weight:650;z-index:1}.headline{font-size:clamp(28px,4vw,42px);line-height:1.2;letter-spacing:-.035em;margin:15px 0 8px;font-weight:650;z-index:1}.headline span{background:linear-gradient(90deg,#5e7bff,#21c8f4);color:transparent;background-clip:text}.subhead{font-size:14px;color:#9ba2b0;margin:0;z-index:1}
+    .orb-wrap{flex:1;min-height:245px;display:grid;place-items:center;width:100%;position:relative}.orb{width:clamp(160px,22vw,228px);height:clamp(160px,22vw,228px);border-radius:50%;position:relative;display:grid;place-items:center;transition:transform .5s ease,filter .5s ease}.orb:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 15deg,#86faff 0deg,#4d6eff 85deg,#bb56ff 190deg,#4774ff 270deg,#86faff 360deg);filter:blur(5px);box-shadow:0 0 14px #6c65ff,0 0 38px #5648ff9c,0 0 76px #4f5bff62;animation:rotate 8s linear infinite}.orb:after{content:"";position:absolute;inset:8px;border-radius:50%;background:#171920;box-shadow:inset 0 0 24px #08090e}.orb-core{position:relative;z-index:1;color:#b8c3ff;opacity:.85;transition:all .4s}.orb-core svg{width:37px;height:37px}.orb.listening{transform:scale(1.05);filter:saturate(1.4)}.orb.listening:before{animation:rotate 2.8s linear infinite;box-shadow:0 0 18px #5deaff,0 0 52px #5548ffb5,0 0 105px #4f5bff83}.orb.speaking{transform:scale(1.1)}.orb.speaking:before{animation:rotate 1.6s linear infinite;filter:blur(7px);box-shadow:0 0 24px #8c71ff,0 0 70px #5648ffc9,0 0 125px #374fff8c}@keyframes rotate{to{transform:rotate(360deg)}}
+    .transcript{width:min(100%,560px);min-height:62px;max-height:130px;overflow:auto;margin:0 auto 20px;padding:0 14px;z-index:1;display:flex;flex-direction:column;gap:10px}.line{font-size:14px;line-height:1.5;color:#cbd0dd;animation:appear .25s ease}.line b{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#747e92;margin-bottom:3px}.line.agent{color:#e2e7ff}.line.user b{color:#69caee}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+    .status{min-height:19px;color:#8991a2;font-size:12px;margin-bottom:15px;z-index:1}.controls{display:flex;align-items:center;gap:12px;z-index:1}.call-button{border:0;border-radius:999px;padding:16px 28px;color:#fff;background:linear-gradient(105deg,#1dd9e8,#2861ff 75%);font:650 14px inherit;letter-spacing:.01em;display:flex;align-items:center;gap:10px;cursor:pointer;box-shadow:0 8px 28px #285aff43;transition:transform .2s,box-shadow .2s}.call-button:hover{transform:translateY(-2px);box-shadow:0 12px 35px #285aff68}.call-button:disabled{opacity:.55;cursor:wait;transform:none}.call-button.end{background:#282b34;border:1px solid #454957;box-shadow:none}.call-button svg{width:17px;height:17px}.privacy{font-size:11px;color:#676f7e;margin-top:22px;z-index:1}
+    @media(max-width:600px){.topbar{height:58px}.secure{font-size:0}.call-card{min-height:calc(100vh - 92px);border-radius:22px;padding:34px 16px 30px}.orb-wrap{min-height:210px}.headline{font-size:30px}.transcript{min-height:45px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 4.2 12h5.1L7 22l12.8-12h-5.4L17 2h-5Z" fill="white"/></svg></span>KSN <span style="color:#737c8c;font-weight:450">Product Assistant</span></div>
+    <div class="secure"><i id="connection-dot"></i><span id="connection-label">Ready when you are</span></div>
+  </header>
+  <main>
+    <section class="call-card" aria-label="Voice assistant call">
+      <div class="eyebrow">KSN INDUSTRIES CUSTOMER SUPPORT</div>
+      <h1 class="headline">Hello, <span id="guest-name">there</span></h1>
+      <p class="subhead" id="subhead"></p>
+      <div class="orb-wrap"><div class="orb" id="orb" aria-hidden="true"><div class="orb-core"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 1 0 6 0V6a3 3 0 0 0-3-3Z" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 10.5v.8a6.5 6.5 0 0 0 13 0v-.8M12 18v3m-4 0h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div></div></div>
+      <div class="transcript" id="transcript" aria-live="polite"></div>
+      <div class="status" id="status">	Your intelligent voice assistant for technical and product enquiries..</div>
+      <div class="controls"><button class="call-button" id="call-button" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3.5 9 3l2 4.8-2.2 1.7a14.6 14.6 0 0 0 5.7 5.7l1.7-2.2 4.8 2-.5 2.4a2 2 0 0 1-2.2 1.6A16.8 16.8 0 0 1 5 5.7a2 2 0 0 1 1.6-2.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m17 3 .7 2.3L20 6l-2.3.7L17 9l-.7-2.3L14 6l2.3-.7L17 3Z" fill="currentColor"/></svg><span>Start a conversation</span></button></div>
+      <div class="privacy">Allow microphone access when your browser asks.</div>
+    </section>
+  </main>
+  <script type="module">
+    import { Room, RoomEvent, Track } from 'https://cdn.jsdelivr.net/npm/livekit-client@2.15.6/dist/livekit-client.esm.mjs';
+    const button=document.querySelector('#call-button'), status=document.querySelector('#status'), transcript=document.querySelector('#transcript'), orb=document.querySelector('#orb'), dot=document.querySelector('#connection-dot'), label=document.querySelector('#connection-label'), subhead=document.querySelector('#subhead');
+    let room=null, active=false, audioElements=[];
+    const setState=(text,color='#53d6a4')=>{label.textContent=text;dot.style.background=color;dot.style.boxShadow=`0 0 10px ${color}88`};
+    function addLine(text,who){if(!text?.trim())return;const line=document.createElement('div');line.className=`line ${who}`;const name=document.createElement('b');name.textContent=who==='agent'?'KSN assistant':'You';line.append(name,document.createTextNode(text.trim()));transcript.append(line);transcript.scrollTop=transcript.scrollHeight;while(transcript.children.length>6)transcript.firstChild.remove()}
+    function attachAudio(track){const el=track.attach();el.autoplay=true;el.playsInline=true;el.style.display='none';document.body.append(el);audioElements.push(el)}
+    function cleanup(){audioElements.forEach(el=>{el.pause();el.srcObject=null;el.remove()});audioElements=[];room?.removeAllListeners();room?.disconnect();room=null;active=false;orb.className='orb';button.classList.remove('end');button.querySelector('span').textContent='Start a conversation';button.disabled=false;status.textContent='Your microphone stays off until you start a call.';subhead.textContent='Ask about Durammo deep anode systems and cathodic protection rectifiers.';setState('Ready when you are','#596170')}
+    async function startCall(){button.disabled=true;status.textContent='Connecting to your KSN assistant…';setState('Connecting','#f0c56a');try{const reply=await fetch('/token',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:document.querySelector('#guest-name').textContent})});if(!reply.ok)throw new Error((await reply.json()).error||'Could not start a call.');const {serverUrl,token}=await reply.json();room=new Room({adaptiveStream:true,dynacast:true});room.on(RoomEvent.TrackSubscribed,(track)=>{if(track.kind===Track.Kind.Audio)attachAudio(track)});room.on(RoomEvent.TrackUnsubscribed,(track)=>{track.detach().forEach(el=>el.remove());audioElements=audioElements.filter(el=>el.isConnected)});room.on(RoomEvent.TranscriptionReceived,(segments,participant)=>{const who=participant?.isAgent?'agent':'user';segments.forEach(segment=>addLine(segment.text,who))});room.on(RoomEvent.Disconnected,cleanup);room.on(RoomEvent.ActiveSpeakersChanged,(speakers)=>{const agentTalking=speakers.some(p=>p.isAgent);orb.className=agentTalking?'orb speaking':active?'orb listening':'orb'});await room.connect(serverUrl,token);await room.localParticipant.setMicrophoneEnabled(true);active=true;button.disabled=false;button.classList.add('end');button.querySelector('span').textContent='End conversation';status.textContent='Listening… go ahead and ask your question.';subhead.textContent='You’re connected. Speak naturally, and KSN will respond out loud.';orb.className='orb listening';setState('Call connected')}catch(error){console.error(error);status.textContent=error.message||'Connection failed. Please try again.';setState('Connection issue','#f07878');room?.disconnect();room=null;button.disabled=false}}
+    button.addEventListener('click',()=>active?cleanup():startCall());
+    window.addEventListener('beforeunload',()=>room?.disconnect());
+  </script>
+</body>
+</html>

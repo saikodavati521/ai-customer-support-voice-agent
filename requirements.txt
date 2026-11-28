@@ -1,0 +1,11 @@
+livekit-agents>=1.0
+livekit-plugins-deepgram
+livekit-plugins-inworld
+livekit-plugins-langchain
+langchain
+langchain-google-genai
+chromadb
+sentence-transformers
+docling
+python-dotenv
+pydantic-settings
