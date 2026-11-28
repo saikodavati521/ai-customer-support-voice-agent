@@ -35,6 +35,7 @@ Run from the repository root in PowerShell:
 
 powershell
 
+
 py -3.10 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -57,7 +58,10 @@ Ingest the data::
 The ingestion script reads PDF files directly inside `DOCS_DIR` (default: `docs`). It parses them with Docling, creates hierarchical chunks, embeds the chunks with the configured Sentence Transformers model, and writes them to the configured local ChromaDB collection.
 
 powershell::
+
+
 python "docs ingest.py"
+
 
 The script recreates the configured collection each time, replacing its contents. Stop the voice worker before ingesting again because it keeps the local ChromaDB database open. A successful run prints the number of indexed points.
 
@@ -66,12 +70,17 @@ Run the application::
 Start the LiveKit voice worker in one terminal:
 
 powershell
+
+
 python -m V_agent.main dev
 
 
 Start the browser UI server in a second terminal:
 
+
 powershell
+
+
 python -m V_agent.web
 
 
